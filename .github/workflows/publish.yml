@@ -264,7 +264,7 @@ jobs:
       # tool was never reached; the first run to get past attestation died with
       # `cosign: command not found`, exit 127, run 39956868762.
       - name: Install cosign
-        uses: sigstore/cosign-installer@398d4b0eeef1380460a10c8013a76f728fb906ac # v3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # Pinned, not inherited — and it must be a v2.x, which is measured, not
           # assumed. cosign v3 releases ship `.sigstore.json` bundles and no
