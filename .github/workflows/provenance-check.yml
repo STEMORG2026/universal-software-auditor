@@ -41,7 +41,7 @@ jobs:
       # 40073426157, which failed every bundle with `unknown flag: --digest`
       # while the same call passed in publish.yml under v2.6.5. A pinned action
       # is not a pinned tool.
-      - uses: sigstore/cosign-installer@398d4b0eeef1380460a10c8013a76f728fb906ac # v3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           cosign-release: 'v2.6.5'
 
