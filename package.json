@@ -103,21 +103,21 @@
     "yaml": "^2.6.1"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.0.0",
-    "dependency-cruiser": "^18.7.0",
-    "eslint": "^10.12.0",
+    "dependency-cruiser": "^18.9.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.9",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
     "typescript": "^5.7.3",
-    "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.5",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.1",
     "vitest": "^5.0.0"
   }
 }
